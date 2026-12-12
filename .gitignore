@@ -1,0 +1,6 @@
+logos/
+*.log
+.DS_Store
+_proto/
+_mtest.html
+_dtest.html
